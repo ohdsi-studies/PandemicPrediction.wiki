@@ -1,1 +1,19 @@
-TODO
+# Background
+
+In early 2020 the OHDSI community held a 'study-a-thon' that included developing prediction models that could identify patients at high risk of serious COVID-19 outcomes.  The community decided at the time there was insufficient COVID-19 data to develop the models, so it was decided to use patients with influenza as a proxy.  The models developed on influenza patients were then validated on the small amount of patients' data who had COVID-19 across the OHDSI network.  This work was published in BMC Medical Research Methodology [here](https://bmcmedresmethodol.biomedcentral.com/articles/10.1186/s12874-022-01505-z).  These prediction models were used by some countries to help prioritize COVID-19 interventions. 
+
+It is commonly known that prediction model performance, especially calibration, deteriorates over time.  This is often due to changed in medicine and the way data are recorded.  COVID-19 has various strains and vaccinations were introduced at the end of 2020.  These factors are likely to have impacted the performance of the models.  It is of interest to see how the discrimination and calibration of the COVID-19 models changed over time, between the development in early 2020 to the end of 2023.  In this study we will apply the OHDSI COVID-19 models to 3-month time windows from model development until the end of 2023 to calculate model performance.  We will implement the models on patients with influenza (the population used to develop the models) and patients with COVID-19 (the population of interest for the models).  We will then investigate whether we can see the impact of different strains and the vaccinations on the model performance.
+
+This research is of interest, as it will provide information to guide model updating, which will be beneficial if any new pandemic occurs in the future. This research will focus on how model performance changes over time and help guide answer whether model updating is required and when model updating should be implemented. We hope to use this insight to answer how best to implement model updating in the future.
+
+# Methods
+
+## Data
+
+## Models
+
+## Performance Metrics
+
+# How to get involved
+
+  
