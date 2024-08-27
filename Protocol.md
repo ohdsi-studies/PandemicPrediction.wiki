@@ -10,7 +10,22 @@ This research is of interest, as it will provide information to guide model upda
 
 ## Data
 
+This study requires data to be mapped to the OMOP common data model (CDM).  
+
 ## Models
+
+Five different prediction tasks were addressed by OHDSI in 2020.  LASSO logistic regression models using thousands of candidate predictors (age in 5-year bins, sex, and historic records of drugs/conditions prior to index) were developed and then simplified into score-based models using a handful of key predictors.  We aim to investigate the full LASSO logistic regression models in addition to the five simple score-based models.
+
+### Task 1: Hospitalization within 30 days in patients with an outpatient visit and covid/flu like symptoms or positive test
+
+### Task 2: Hospitalization with severe complications (ICU/death) within 30 days in patients with an outpatient visit and covid/flu like symptoms or positive test
+
+### Task 3: Hospitalization with death within 30 days in patients with an outpatient visit and covid/flu like symptoms or positive test
+
+### Task 4: Severe complications (ICU/death) within 30 days in patients hospitalized with pneumonia
+
+### Task 5: Death within 30 days in patients hospitalized with pneumonia
+
 
 ## Performance Metrics
 
