@@ -18,28 +18,44 @@ Five different prediction tasks were addressed by OHDSI in 2020.  LASSO logistic
 
 ### Task 1: Hospitalization within 30 days in patients with an outpatient visit and covid/flu like symptoms or positive test
 
-This models aimed to predict which patients with COVID-19 during an outpatient visit would require hospitalization for COVID-19.  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with influenza or influenza symptoms during an outpatient visit, with the outpatient visit being index date.  The outcome was being hospitalized within 30 days of the outpatient visit (index).
+This model aimed to predict which patients with COVID-19 during an outpatient visit would require hospitalization for COVID-19.  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with influenza or influenza symptoms during an outpatient visit, with the outpatient visit being index date.  The outcome was being hospitalized within 30 days of the outpatient visit (index).
 
 The intended target population is patients with a COVID-19 positive tests during an outpatient visit.  The intended outcome is the same, being hospitalized within 30 days of the outpatient visit.
 
 ### Task 2: Hospitalization with severe complications (ICU/death) within 30 days in patients with an outpatient visit and covid/flu like symptoms or positive test
 
-This models aimed to predict which patients with COVID-19 during an outpatient visit would require hospitalization for severe outcomes due to COVID-19 (requiring ventilation and/or ICU or death).  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with influenza or influenza symptoms during an outpatient visit, with the outpatient visit being index date.  The outcome was being hospitalized and requiring ventilation/ICU or death within 30 days of the outpatient visit (index).
+This model aimed to predict which patients with COVID-19 during an outpatient visit would require hospitalization for severe outcomes due to COVID-19 (requiring ventilation and/or ICU or death).  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with influenza or influenza symptoms during an outpatient visit, with the outpatient visit being index date.  The outcome was being hospitalized and requiring ventilation/ICU or death within 30 days of the outpatient visit (index).
 
 The intended target population is patients with a COVID-19 positive tests during an outpatient visit.  The intended outcome is the same, being hospitalized and requiring ventilation/ICU or death within 30 days of the outpatient visit.
 
 ### Task 3: Hospitalization with death within 30 days in patients with an outpatient visit and covid/flu like symptoms or positive test
 
-This models aimed to predict which patients with COVID-19 during an outpatient visit would die due to COVID-19.  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with influenza or influenza symptoms during an outpatient visit, with the outpatient visit being index date.  The outcome was death within 30 days of the outpatient visit (index).  Therefore the outcome did not require hospitalization unlike Task 2.  This accounted for hospitals being too busy at the start of the pandemic resulting in some patients being unable to be hospitalized. 
+This model aimed to predict which patients with COVID-19 during an outpatient visit would die due to COVID-19.  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with influenza or influenza symptoms during an outpatient visit, with the outpatient visit being index date.  The outcome was death within 30 days of the outpatient visit (index).  Therefore the outcome did not require hospitalization unlike Task 2.  This accounted for hospitals being too busy at the start of the pandemic resulting in some patients being unable to be hospitalized. 
 
 The intended target population is patients with a COVID-19 positive tests during an outpatient visit.  The intended outcome is the same, death within 30 days of the outpatient visit.
 
 ### Task 4: Severe complications (ICU/death) within 30 days in patients hospitalized with pneumonia
 
+This model aimed to predict which patients hospitalized with COVID-19 would have severe complications.  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with pneumonia during an inpatient visit, with the inpatient visit being index date.  The outcome was ventilation requirement and/or ICU visit or death within 30 days of the inpatient visit (index).  
+
+The intended target population is patients with pneumonia during an inpatient visit.  The intended outcome is the same, ventilation requirement and/or ICU visit or death within 30 days of the inpatient visit.  This task is valid for influenza and COVID patients.
+
+
 ### Task 5: Death within 30 days in patients hospitalized with pneumonia
 
+This model aimed to predict which patients hospitalized with COVID-19 would die due to COVID-19.  Due to the model being developed early in the pandemic, there was a lack of recording of COVID-19 tests in the data.  Therefore, the model was developed using a target population consisting of patients with pneumonia during an inpatient visit, with the inpatient visit being index date.  The outcome was death within 30 days of the inpatient visit (index).  
+
+The intended target population is patients with pneumonia during an inpatient visit.  The intended outcome is the same, death within 30 days of the inpatient visit.  This task is valid for influenza and COVID patients.
 
 ## Performance Metrics
+
+The two main prediction model metrics are calibration and discrimination.  We will investigate the area under the receiver operating characteristic (AUROC) as a measure of overall discrimination and calibration-in-the-large and E-statistic as measures of calibration. In addition, we will calculate the brier score and the sensitivity/specificity/PPV/NPV at 100 different thresholds.
+
+## Analysis
+
+We will create 3-month time windows starting on ... and ending on ... .  We will extract the target populations of interest restricted to each 3-month time period from the retrospective OMOP data, apply the 5 LASSO models and 5 simple score-based models to the time-window restricted target populations and compare the predicted risks with the observed outcome.
+
+We will then plot the performances over time and highlight when the vaccinations became available and when different strains occurred.
 
 # How to get involved
 
